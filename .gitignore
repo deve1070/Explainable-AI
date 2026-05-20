@@ -1,10 +1,15 @@
+.vscode
+/vscode-notebook-cell:/home/dmk/Documents/xai_project/notebooks/model_importance.ipynb#W6sZmlsZQ%3D%3D
+/vscode-notebook-cell:/home/dmk/Documents/xai_project/notebooks/shap_analysis.ip
+npy#W2sZmlsZQ%3D%3D
+/vscode-notebook-cell:/home/dmk/Documents/xai_project/notebooks/shap_analysis.ip
+npy#W3sZmlsZQ%3D%3D
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
 *$py.class
 
-# C extensions
-*.so
+# C extensions*.so
 
 # Distribution / packaging
 .Python
@@ -215,4 +220,8 @@ marimo/_lsp/
 __marimo__/
 
 # Streamlit
+<<<<<<< HEAD
 .streamlit/secrets.toml
+=======
+.streamlit/secrets.toml
+>>>>>>> 1887305 (notebooks for explainable AI implementation)
